@@ -9,4 +9,12 @@ Mizer is a R package to run multi-species size-spectrum models of fish communiti
 
 * Zhang, C., Chen, Y., & Ren, Y. (2015). Assessing uncertainty of a multispecies size-spectrum model resulting from process and observation errors. ICES Journal of Marine Science: Journal du Conseil, 72(8), 2223-2233.
 
+* Jennings, S. & Collingridge, K. Predicting Consumer Biomass, Size-Structure,
+Production, Catch Potential, Responses to Fishing and Associated Uncertainties in the World’s Marine Ecosystems. (2015) PLoS ONE 10(7), e0133794.
+
 * Zhang, C., Chen, Y., & Ren, Y. (2016). An evaluation of implementing long-term MSY in ecosystem-based fisheries management: Incorporating trophic interaction, bycatch and uncertainty. Fisheries Research, 174, 179-189.
+
+* Spence M., Blackwell, P. & Blanchard J.L. (2016) Parameter uncertainty of a dynamic multispecies size spectrum model. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0022 (In press)
+_Bayesian parameter estimation and uncertainty_
+
+* Datta, S. & Blanchard J.L. (2016) The effects of seasonal processes on size spectrum dynamics. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0468 (In press)

@@ -1,6 +1,6 @@
 # Welcome to the mizer wiki!
 
-Mizer is a R package to run multi-species size-spectrum models of fish communities.  The package is on CRAN and therefore available from R's build-it package manager.  All info about mizer is currently available in the Vignette embedded in the package.
+Mizer is an R package to run multi-species size-spectrum models of fish communities.  The package is on CRAN and therefore available from R's build-it package manager.  All info about mizer is currently available in the Vignette embedded in the package.
 
 ### Publications using mizer:
 * F. Scott, J.L. Blanchard and K.H. Andersen: mizer: an R package for multispecies, trait-based and community size spectrum ecological modelling. Methods in Ecology and Evolution 5(10) 1121-1125 (2014). _Contains the "official" announcement and description of mizer_

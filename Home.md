@@ -22,11 +22,11 @@ Mizer is an R package to run multi-species size-spectrum models of fish communit
 * Spence M., Blackwell, P. & Blanchard J.L. (2016) Parameter uncertainty of a dynamic multispecies size spectrum model. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0022 (In press)
 _Bayesian parameter estimation and uncertainty_
 
-* Datta, S. & Blanchard J.L. (2016) The effects of seasonal processes on size spectrum dynamics. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0468 (In press)* J.L. Blanchard, K.H. Andersen, F. Scott, N.T. Hinzen, G. Piet, S. Jennings (2014): Evaluating targets and trade-offs among fisheries and conservation objectives using a multispecies size spectrum model. J. Applied Ecology, 51: 612–622. doi:10.1111/1365-2664.12238. _Application of mizer on the North Sea_
+* Datta, S. & Blanchard J.L. (2016) The effects of seasonal processes on size spectrum dynamics. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0468 (In press)
 
 * Zhang, C., Chen, Y., & Ren, Y. (2015). Assessing uncertainty of a multispecies size-spectrum model resulting from process and observation errors. ICES Journal of Marine Science: Journal du Conseil, 72(8), 2223-2233.
 
 * Jennings, S. & Collingridge, K. Predicting Consumer Biomass, Size-Structure,
 Production, Catch Potential, Responses to Fishing and Associated Uncertainties in the World’s Marine Ecosystems. (2015) PLoS ONE 10(7), e0133794.
 
-* J.L. Blanchard, K.H. Andersen, F. Scott, N.T. Hinzen, G. Piet, S. Jennings (2014): Evaluating targets and trade-offs among fisheries and conservation objectives using a multispecies size spectrum model. J. Applied Ecology, 51: 612–622. doi:10.1111/1365-2664.12238 
+* J.L. Blanchard, K.H. Andersen, F. Scott, N.T. Hinzen, G. Piet, S. Jennings (2014): Evaluating targets and trade-offs among fisheries and conservation objectives using a multispecies size spectrum model. J. Applied Ecology, 51: 612–622. doi:10.1111/1365-2664.12238. _Application of mizer on the North Sea_

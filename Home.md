@@ -7,11 +7,17 @@ Mizer is an R package to run multi-species size-spectrum models of fish communit
 
 ### Publications using mizer:
 
+* Zhang C, Chen Y, Xu B, Xue Y, Ren Y. Evaluating fishing effects on the stability of fish communities using a size-spectrum model. Fisheries Research. 2018 Jan 1;197:123-30.
+
 * Szuwalski CS, Burgess MG, Costello C, Gaines SD (2017) High fishery catches through trophic cascades in China. Proc Natl Acad Sci USA 114:717–721. _Application to the South-east China Sea_
 
-N.S. Jacobsen, M. Burgess and K.H. Andersen (2017): Efficiency of fisheries is increasing at the ecosystem level. Fish and Fisheries 18(2) 199-211. doi:10.1111/faf.12171.
+* N.S. Jacobsen, M. Burgess and K.H. Andersen (2017): Efficiency of fisheries is increasing at the ecosystem level. Fish and Fisheries 18(2) 199-211. doi:10.1111/faf.12171.
 
 * Zhang, C., Chen, Y., & Ren, Y. (2016). An evaluation of implementing long-term MSY in ecosystem-based fisheries management: Incorporating trophic interaction, bycatch and uncertainty. Fisheries Research, 174, 179-189.
+
+* Zhang C, Chen Y, Thompson K, Ren Y. Implementing a multispecies size-spectrum model in a data-poor ecosystem. Acta Oceanologica Sinica. 2016 Apr 1;35(4):63.
+
+* Zhang C, Chen Y, Ren Y. The efficacy of fisheries closure in rebuilding depleted stocks: Lessons from size-spectrum modeling. Ecological Modelling. 2016 Jul 24;332:59-66.
 
 * Spence M., Blackwell, P. & Blanchard J.L. (2016) Parameter uncertainty of a dynamic multispecies size spectrum model. Canadian Journal of Fisheries and Aquatic Sciences. 10.1139/cjfas-2015-0022 (In press)
 _Bayesian parameter estimation and uncertainty_

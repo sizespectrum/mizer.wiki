@@ -6,7 +6,7 @@ Mizer can also be used to create web apps that allow users to explore models wit
 
 Mizer is still under active development, currently funded by the European Commission Horizon 2020 Research and Innovation Programme under Grant Agreement No. 634495 for the project MINOUW (http://minouw-project.eu/) and the Australian Research Council Discovery Project ("Rewiring Marine Food Webs").
 
-Does your project or publication uses mizer? If so, we'd love to know. You can also join our Google Discussion group here: https://groups.google.com/forum/#!forum/size-spectrum-models
+Does your project or publication use mizer? If so, we'd love to know. You can also join our Google Discussion group here: https://groups.google.com/forum/#!forum/size-spectrum-models
 
 ### Publications describing mizer:
 * F. Scott, J.L. Blanchard and K.H. Andersen: mizer: an R package for multispecies, trait-based and community size spectrum ecological modelling. Methods in Ecology and Evolution 5(10) 1121-1125 (2014). _Contains the "official" announcement and description of mizer_

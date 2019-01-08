@@ -4,7 +4,9 @@ Mizer is an R package to run multi-species size-spectrum models of fish communit
 
 Mizer can also be used to create web apps that allow users to explore models without the need to install R. An [example of such an app](https://mizer.shinyapps.io/selectivity/) investigates the effect of switching to a gear with a T90 extension net to reduce the catches of undersize hake and red mullet.
 
-Mizer is still under active development, currently funded by the European Commission Horizon 2020 Research and Innovation Programme under Grant Agreement No. 634495 for the project MINOUW (http://minouw-project.eu/).
+Mizer is still under active development, currently funded by the European Commission Horizon 2020 Research and Innovation Programme under Grant Agreement No. 634495 for the project MINOUW (http://minouw-project.eu/) and the Australian Research Council Discovery Project ("Rewiring Marine Food Webs").
+
+Does your project or publication uses mizer? If so, we'd love to know. You can also join our Google Discussion group here: https://groups.google.com/forum/#!forum/size-spectrum-models
 
 ### Publications describing mizer:
 * F. Scott, J.L. Blanchard and K.H. Andersen: mizer: an R package for multispecies, trait-based and community size spectrum ecological modelling. Methods in Ecology and Evolution 5(10) 1121-1125 (2014). _Contains the "official" announcement and description of mizer_
@@ -34,3 +36,31 @@ _Bayesian parameter estimation and uncertainty_
 Production, Catch Potential, Responses to Fishing and Associated Uncertainties in the World’s Marine Ecosystems. (2015) PLoS ONE 10(7), e0133794.
 
 * J.L. Blanchard, K.H. Andersen, F. Scott, N.T. Hinzen, G. Piet, S. Jennings (2014): Evaluating targets and trade-offs among fisheries and conservation objectives using a multispecies size spectrum model. J. Applied Ecology, 51: 612–622. doi:10.1111/1365-2664.12238. _Application of mizer on the North Sea_
+
+
+### Projects that have used/are using mizer:
+
+The MINOUW Project (http://minouw-project.eu/) European Commission Horizon 2020 Research and Innovation Programme under Grant Agreement No. 634495
+
+Rewiring marine food webs: predicting consequences of species range shifts. Australian Research Council Discovery Project DP170104240
+
+Mesopelagic Southern Ocean Prey and Predators (MESOPP), European Commission H2020 (www.mesopp.eu)
+
+Expert Working Group on Benchmarks for Ecosystem Assessment under EBFM. Lenfest Ocean Program 
+
+Marine Ecosystems Research Programme (MERP) (https://marine-ecosystems.org.uk). UK Defra - Natural Environmental Research Council
+
+“Monitoring and Management of Deepwater Fisheries and Stocks” (Deepfishman) European Union Framework 7. 
+
+“Developing fisheries management indicators and targets” (DEFINEIT) European Marifish Joint Research project. 
+
+“Indicators for fisheries Management in Europe” (IMAGE) European Union Framework 6. 
+
+
+
+
+
+
+
+
+

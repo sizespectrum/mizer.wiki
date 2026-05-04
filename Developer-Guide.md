@@ -52,7 +52,7 @@ in the guide by Hadley on R package development.
 To work with the code you will create your own git repository with a copy of the mizer code. Go to https://github.com/sizespectrum/mizer and fork it into your own repository by clicking the "Fork" button.
 
 <center>
-![Fork button on GitHub](images/fork.png){width=80%}
+<img width="80%" alt="Fork button on GitHub" src="https://github.com/user-attachments/assets/070dd586-7a5a-492e-af12-bc4f2b3e883e" />
 </center>
 
 You will be prompted to log in to GitHub. If you do not yet have an account, 
@@ -63,19 +63,19 @@ whichever machine you work on. You can do this from within RStudio. For this you
 click on the "Project" drop-down and then select "New Project...".
 
 <center>
-![New Project menu in RStudio](images/new_project.png){width=80%}
+<img width="80%" alt="New Project menu in RStudio" src="https://github.com/user-attachments/assets/e5a7e670-ad2f-466a-88b6-f497febfb03f" />
 </center>
 
 This will bring up a dialog box where you select "Version Control".
 <center>
-![Version Control option in New Project wizard](images/version_control.png){width=50%}
+<img width="50%" alt="Version Control option in New Project wizard]" src="https://github.com/user-attachments/assets/10740411-131a-465d-b0d2-984546911ca9" />
 </center>
 
 Provided you have Git installed and RStudio was able to find it you can then
 choose "Git" on the next dialog box.
 
 <center>
-![Git option in New Project wizard](images/git.png){width=50%}
+<img width="50%" alt="Git option in New Project wizard" src="https://github.com/user-attachments/assets/639904a9-9c35-48c8-a21b-8ef11afafa5c" />
 </center>
 
 If the Git option is not showing, the you need to troubleshoot, and perhaps
@@ -83,7 +83,7 @@ https://happygitwithr.com/rstudio-see-git.html helps.
 
 In the next dialog box you let RStudio know where to find your fork.
 <center>
-![Repository configuration in New Project wizard](images/repository.png){width=50%}
+<img width="50%" alt="Repository configuration in New Project wizard" src="https://github.com/user-attachments/assets/29cbffd1-a722-4abc-8c81-3751ec0d5a95" />
 </center>
 
 To find the correct repository URL you go back to GitHub to the front page of 
@@ -92,7 +92,7 @@ There you will find a "Clone or download" button which when clicked will
 reveal the repository URL. Make sure that you are on the page of your fork of
 the repository. The URL should contain your GitHub username.
 <center>
-![Clone or download button on GitHub](images/repro_url.png){width=80%}
+<img width="80%" alt="Clone or download button on GitHub" src="https://github.com/user-attachments/assets/b2c5a44e-99f9-4cb6-8943-697a73e607e1" />
 </center>
 
 You can copy that to the clipboard by pressing the
@@ -117,19 +117,19 @@ You are now all set to develop R packages, and
 To set things up, click on Build -> More -> Configure Build Tools.
 
 <center>
-![Configure Build Tools menu](images/build_tools.png)
+<img width="1198" height="488" alt="Configure Build Tools menu" src="https://github.com/user-attachments/assets/8b588d13-c032-44a5-9c32-2c4c95fb5bae" />
 </center>
 
 In the resulting dialog box, tick the checkboxes "Use devtools package functions if available" and "Generate documentation with roxygen" and then click on "Configure".
 
 <center>
-![Roxygen configuration in Project Options](images/roxygen.png){width=50%}
+<img width="50%" alt="Roxygen configuration in Project Options" src="https://github.com/user-attachments/assets/b705fe77-543d-4f5e-8789-8e9cd8a04896" />
 </center>
 
 This will open another dialog box where you tick "Install and Restart".
 
 <center>
-![Install and Restart checkbox](images/tick.png){width=40%}
+<img width="40%" alt="Install and Restart checkbox" src="https://github.com/user-attachments/assets/e6987742-4a67-4e27-84f6-ae08af7b8ee8" />
 </center>
 
 Hit "OK". While you are on the Project Options dialog box, click on
@@ -137,7 +137,7 @@ Hit "OK". While you are on the Project Options dialog box, click on
 to 4, because that is the convention the mizer code follows.
 
 <center>
-![Tab width configuration in Code Editing](images/tabs.png){width=50%}
+<img width="50%" alt="Tab width configuration in Code Editing" src="https://github.com/user-attachments/assets/3d581c8b-e4b9-48a7-9463-bdcffe5180c8" />
 </center>
 
 ## usethis package
@@ -164,7 +164,7 @@ local code, you will want to install mizer using that code. To do this
 go to the "Build" tab in RStudio and click on "Install and Restart" or
 alternatively use the keyboard shortcut Ctrl+Shift+B.
 <center>
-![Install and Restart button in Build tab](images/build.png)
+<img width="1199" height="256" alt="Install and Restart button in Build tab" src="https://github.com/user-attachments/assets/d12e0ce3-44e9-469a-a405-47d0219dc914" />
 </center>
 
 You can watch the progress in the "Build" tab. Once the build has completed, you will see that in the console RStudio automatically runs

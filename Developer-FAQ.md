@@ -24,23 +24,23 @@ a newer version, which is easy from the Help menu under "Check for Updates".
 
 2. Make sure you have set the upstream repository correctly. You can check this
 with the command in the terminal
-```
-git remote -v
-```
-If that does not list sizespectrum/mizer as the upstream repository for both
-fetch and push, then you should execute the command
-```
-git remote add upstream https://github.com/sizespectrum/mizer.git
-```
+    ```
+    git remote -v
+    ```
+    If that does not list sizespectrum/mizer as the upstream repository for both
+    fetch and push, then you should execute the command
+    ```
+    git remote add upstream https://github.com/sizespectrum/mizer.git
+    ```
 
 3. Choose a name for your branch. It should be something that indicates the
 feature you want to implement with the pull request. Then issue the commands
-```
-git fetch upstream
-git checkout -b name_of_your_branch upstream/master
-git push --set-upstream origin name_of_your_branch
-```
-where you should replace both `name_of_your_branch` with the actual name that you  
+    ```
+    git fetch upstream
+    git checkout -b name_of_your_branch upstream/master
+    git push --set-upstream origin name_of_your_branch
+    ```
+    where you should replace both `name_of_your_branch` with the actual name that you  
 have chosen for you branch.
 
 You now have a new branch that is identical to sizespectrum/master. You can now
@@ -52,6 +52,7 @@ described in the "[Working with git and GitHub](working_with_git.html)" tutorial
 
 <details>
 <summary>How can I get a clean master branch?</summary>
+
 The recommended way of working in your fork of the mizer project is to keep the
 master branch of your repository always in sync with the master branch at
 https://github.com/sizespectrum/mizer, and to create a feature branch for any of
@@ -70,10 +71,11 @@ you can still switch to it in the future.
 To create this new branch, first make sure you have selected the master branch
 on the "Switch branch" dropdown in RStudio Git panel and then click the button
 to the left of that dropdown.
-<center>
-![New branch button](images/new_branch_button.png){width=30%}
+    <center>
+    <img width="30%" alt="New branch button" src="https://github.com/user-attachments/assets/17d111e5-d231-4ce8-9985-de38c02703ee" />
+    </center>
 
-In the dialog box enter a name for your new branch and click "Create".
+    In the dialog box enter a name for your new branch and click "Create".
 
 2. Go to the "Terminal" tab in RStudio. This should be the tab next to the
 "Console" tab. If it is not there and you don't know why not, then you are 
@@ -81,23 +83,23 @@ possibly running a very old version of RStudio and you will want to update to
 a newer version, which is easy from the Help menu under "Check for Updates".
 
 3. Make sure you have set the upstream repository correctly. You can check this
-with the command in the terminal
-```
-git remote -v
-```
-If that does not list sizespectrum/mizer as the upstream repository for both
-fetch and push, then you should execute the command
-```
-git remote add upstream https://github.com/sizespectrum/mizer.git
-```
+    with the command in the terminal
+    ```
+    git remote -v
+    ```
+    If that does not list sizespectrum/mizer as the upstream repository for both
+    fetch and push, then you should execute the command
+    ```
+    git remote add upstream https://github.com/sizespectrum/mizer.git
+    ```
 
 4. Now issue the following commands in the terminal:
-```
-git checkout master
-git pull upstream master
-git reset --hard upstream/master
-git push origin master --force
-```
+    ```
+    git checkout master
+    git pull upstream master
+    git reset --hard upstream/master
+    git push origin master --force
+    ```
 
 Now both your local repository and your GitHub repository have the master branch
 identical to the official master branch. You can now create new feature branches

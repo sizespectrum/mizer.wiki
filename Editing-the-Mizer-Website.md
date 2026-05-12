@@ -102,6 +102,9 @@ To get those changes reflected on the online site you will need to make
 a pull request for your changed files against the master branch of the upstream 
 repository. 
 
+## Sync navbar to mizerCourse
+When the navbar has been changed, to get the same changes into the navbar on the mizer course run the script in `dev_scripts/sync_course_navbar`.
+
 
 ## GitHub pages
 The website is hosted with [GitHub Pages](https://pages.github.com/). In the

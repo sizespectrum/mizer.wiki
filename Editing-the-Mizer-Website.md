@@ -130,7 +130,8 @@ header:
 1. Note where `# Package index` begins in the freshly generated file.
 2. Delete everything above that line.
 3. Paste the following at the top of the file (preserving the blank line
-   before `# Package index`):
+   before `# Package index`)
+4. Remove the backslashes `\`. They are added below only to get around limitations of the GitHub wiki markdown.
 
 ```
 # Mizer
@@ -141,19 +142,19 @@ Mizer models marine ecosystems subject to fishing. It tracks the full size distr
 
 ## Installation
 
-```r
+\`\`\`r
 install.packages("mizer")
 remotes::install_github("sizespectrum/mizer")  # development version
-```
+\`\`\`
 
 ## Quick start
 
-```r
+\`\`\`r
 library(mizer)
 params <- newMultispeciesParams(NS_species_params, NS_interaction)
 sim <- project(params, t_max = 10, effort = 0)
 plot(sim)
-```
+\`\`\`
 
 See the [Get started](https://sizespectrum.org/mizer/articles/mizer.md) article for a full walkthrough. Extension packages add new biology (temperature dependence, starvation mortality, seasonal dynamics) — see [Using extension packages](https://sizespectrum.org/mizer/articles/using-extension-packages.md).
 ```

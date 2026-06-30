@@ -165,56 +165,13 @@ See the [Get started](https://sizespectrum.org/mizer/articles/mizer.md) article 
 by a Python script that combines the `llms.txt` index with the inlined
 content of the most important reference pages and articles.  Regenerate it
 whenever the documentation changes substantially (new functions, revised
-vignettes, etc.):
-
-```python
-import re, os
-
-docs = 'docs'  # run from the mizer repo root
-
-def read(path):
-    with open(path) as f: return f.read()
-
-def strip_images(text):
-    return '\n'.join(l for l in text.split('\n') if not re.match(r'^\s*!\[', l))
-
-def strip_references(text):
-    m = re.search(r'\n## References\n', text)
-    return text[:m.start()] if m else text
-
-def process_ref(name):
-    return strip_images(read(os.path.join(docs, 'reference', name))).rstrip()
-
-def process_article(name):
-    t = read(os.path.join(docs, 'articles', name))
-    return strip_references(strip_images(t)).rstrip()
-
-ref_pages = [
-    'MizerParams-class.md', 'MizerSim-class.md', 'species_params.md',
-    'newMultispeciesParams.md', 'project.md', 'steady.md', 'setFishing.md',
-    'setResource.md', 'setBevertonHolt.md', 'getRates.md', 'matchGrowth.md',
-]
-articles = [
-    'model_description.md', 'extending-mizer.md',
-    'cheatsheet-analysis-and-plotting.md',
-]
-
-parts = [read(os.path.join(docs, 'llms.txt')).rstrip()]
-parts.append('\n\n---\n\n# Full Reference Documentation\n\nThe sections below contain the complete documentation for the most important functions and articles. They are included here so that an AI agent can answer questions about mizer without fetching individual pages.\n')
-parts.append('\n## Reference pages\n')
-for name in ref_pages:
-    parts.append('\n---\n\n' + process_ref(name) + '\n')
-parts.append('\n## Key articles\n')
-for name in articles:
-    parts.append('\n---\n\n' + process_article(name) + '\n')
-
-with open(os.path.join(docs, 'llms-full.txt'), 'w') as f:
-    f.write('\n'.join(parts))
+vignettes, etc.).
+This script is saved as `dev_scripts/build_llms_full.py`) and you run it from
+the repo root with 
 ```
-
-Save this script (e.g. as `dev_scripts/build_llms_full.py`) and run it from
-the repo root with `python3 dev_scripts/build_llms_full.py` after each site
-build.
+python3 dev_scripts/build_llms_full.py
+```
+after each site build. You then go to the `mizerAgents` repository and commit and push the updated `llms.txt` and `llms-full.txt`.
 
 To add or remove pages from `llms-full.txt`, edit the `ref_pages` and
 `articles` lists in the script.

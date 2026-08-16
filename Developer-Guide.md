@@ -24,4 +24,4 @@ This guide provides an overview of mizer's internal architecture, design princip
 | **[Upgrading Mizer Data](Upgrading-Mizer-Data-Objects)** | Class changes, new slots, updating `upgradeParams()`, and updating stored fixtures |
 | **[Test Organisation](Test-Organisation)** | Naming conventions for test files, snapshots, and splitting files |
 | **[Test Fixtures & Speed](Test-Fixtures)** | Shared `_small` fixtures, parallel workers, and experimental test gating |
-| **[Building Documentation & Website](Building-Documentation-and-Website)** | Cheatsheet generation, `llms.txt`, `_pkgdown.yml`, and navbar syncing |
+| **[Building Documentation & Website](Building-Documentation-and-Website)** | Guide-article generation, `llms.txt`, `_pkgdown.yml`, and navbar syncing |

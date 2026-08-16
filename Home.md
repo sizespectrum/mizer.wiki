@@ -2,7 +2,7 @@
 
 This wiki contains technical architecture documentation and guides for developers, maintainers, and contributors to the [mizer](https://github.com/sizespectrum/mizer) R package.
 
-For user guides, cheatsheets, and function references, visit the [mizer website](https://sizespectrum.org/mizer/).
+For topic guides and function references, visit the [mizer website](https://sizespectrum.org/mizer/).
 
 ---
 
@@ -23,4 +23,4 @@ For user guides, cheatsheets, and function references, visit the [mizer website]
 - **[Upgrading Mizer Data Objects](Upgrading-Mizer-Data-Objects)**: Steps for adding slots to `MizerParams` / `MizerSim`, updating `upgradeParams()`, and bumping version gating.
 - **[Test Organisation](Test-Organisation)**: Test file naming conventions (`test-<file>.R`) and snapshot rules.
 - **[Test Fixtures and Keeping the Suite Fast](Test-Fixtures)**: Shared `_small` fixtures in `helper.R`, `delayedAssign()`, and parallel test execution.
-- **[Building Documentation and Website](Building-Documentation-and-Website)**: Generating cheatsheets, maintaining `llms.txt`, and configuring `_pkgdown.yml`.
+- **[Building Documentation and Website](Building-Documentation-and-Website)**: Generating the guide articles, maintaining `llms.txt`, and configuring `_pkgdown.yml`.

@@ -24,7 +24,7 @@ make, and about the two choices that are silently wrong.
 
 | Situation | Call |
 |---|---|
-| Any new report about a choice mizer made or an input it adjusted | `signal_info()` |
+| Any new report about a choice mizer made or an input it adjusted | [`signal_info()`](https://sizespectrum.org/mizer/reference/signal_info.html) |
 | A setter is leaving a frozen array alone although the parameters say otherwise | [`signal_not_recalculated()`](https://sizespectrum.org/mizer/reference/signal_not_recalculated.html) |
 | The user changed something and it is being ignored because an array is frozen | [`signal_frozen_changes()`](https://sizespectrum.org/mizer/reference/signal_frozen_changes.html) — do not raise [`signal_frozen()`](https://sizespectrum.org/mizer/reference/signal_frozen.html) directly |
 | Progress during a long job ("Computing …") | plain `message()` |
